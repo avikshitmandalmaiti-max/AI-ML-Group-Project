@@ -1,0 +1,13 @@
+class,found,unique,kept
+potato__healthy,152,152,152
+potato__early_blight,1000,1000,800
+potato__late_blight,1000,1000,800
+tomato__healthy,1591,1585,800
+tomato__early_blight,1000,1000,800
+tomato__late_blight,1909,1901,800
+tomato__leaf_mold,952,952,800
+rice__healthy,17070,16585,800
+rice__blast,18950,17245,800
+rice__brown_spot,21465,19423,800
+rice__hispa,14170,13750,800
+rice__scald,9625,7415,800

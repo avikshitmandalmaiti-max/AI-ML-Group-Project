@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#173d2b" />
+  <title>LeafGuard AI | Crop Health Intelligence</title>
+  <meta name="description" content="A demo crop health platform for leaf screening, treatment guidance, and farm yield insights." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="LeafGuard AI home">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26.8 4.7C16.2 4.8 7.4 8.3 6 16.1c-.8 4.6 2.5 8.1 6.7 7.4 8.2-1.3 12.8-9.4 14.1-18.8Z" fill="currentColor"/><path d="M4.8 27.3c4.5-7.3 9.2-11.7 16.5-16" fill="none" stroke="#f4f8ef" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <span>LeafGuard<span class="brand-ai"> AI</span><small>FIELD INTELLIGENCE</small></span>
+      </a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-links">
+        <a class="nav-link active" href="#overview"><span>▦</span> Overview</a>
+        <a class="nav-link" href="#scanner"><span>⌗</span> Leaf scanner <i class="nav-dot"></i></a>
+        <a class="nav-link" href="#advisory"><span>✳</span> Treatment advisory</a>
+        
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-help-icon">?</div>
+        <div><strong>Live model</strong><p>EfficientNet-B0 trained on 12 leaf classes.</p></div>
+        <span class="status-dot"></span>
+      </div>
+      <div class="sidebar-footer">BUILT FOR HEALTHIER HARVESTS</div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="currentSection">Overview</strong></div>
+        <div class="topbar-right">
+          
+          <div class="avatar" title="Demo user">FG</div>
+        </div>
+      </header>
+
+      <section class="page-section" id="overview">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> CROP HEALTH INTELLIGENCE</div>
+            <h1>Grow with confidence.<br><em>Harvest with insight.</em></h1>
+            <p class="hero-copy">One place to screen leaf health, explore next steps, and understand the factors shaping your farm's yield.</p>
+            <a class="button button-primary" href="#scanner">Analyze a leaf <span>↗</span></a>
+          </div>
+          <div class="hero-art" role="img" aria-label="Illustration of a healthy green leaf">
+            <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+            <div class="art-sun"></div>
+            <svg class="hero-leaf" viewBox="0 0 280 280" aria-hidden="true">
+              <defs><linearGradient id="leafGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#276342"/><stop offset="1" stop-color="#9fcf83"/></linearGradient></defs>
+              <path d="M47 231C42 143 75 54 224 37C231 133 188 217 101 239C81 244 61 240 47 231Z" fill="url(#leafGrad)"/>
+              <path d="M48 233C91 175 135 123 214 53" fill="none" stroke="#d9edc8" stroke-width="4" stroke-linecap="round"/>
+              <path d="M94 174L87 116M124 145L166 149M151 118L149 83M103 203L151 203M177 93L202 96" fill="none" stroke="#c1e4a9" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M46 233C35 245 29 253 22 264" fill="none" stroke="#276342" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <span class="art-caption"><span class="caption-dot"></span> Better decisions start early</span>
+          </div>
+        </div>
+
+        <div class="stat-grid">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon green">⌗</span><span class="stat-label">LEAF SCREENING</span></div>
+            <div class="stat-value">01 <span>step</span></div>
+            <p>Upload a photo to begin</p>
+            <div class="mini-progress"><span style="width:78%"></span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon gold">✳</span><span class="stat-label">EXPERT GUIDANCE</span></div>
+            <div class="stat-value">Rule-based</div>
+            <p>Recommendations from verified rules</p>
+            <div class="stat-note">MODEL INTEGRATION PENDING</div>
+          </article>
+          
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">YOUR WORKFLOW</div><h2>From leaf to action</h2></div>
+          <span class="muted small">A simple, connected process</span>
+        </div>
+        <div class="workflow-grid">
+          <a href="#scanner" class="workflow-card">
+            <div class="workflow-number">01 / DETECT</div><div class="workflow-icon leaf-icon">♧</div>
+            <h3>Screen leaf health</h3><p>Start with a clear image of a crop leaf and prepare it for AI classification.</p><span class="card-arrow">↗</span>
+          </a>
+          <a href="#advisory" class="workflow-card">
+            <div class="workflow-number">02 / ADVISE</div><div class="workflow-icon advise-icon">✳</div>
+            <h3>Explore next steps</h3><p>Review disease-specific guidance, prevention practices, and safety checks.</p><span class="card-arrow">↗</span>
+          </a>
+          
+        </div>
+      </section>
+
+      <section class="page-section feature-section" id="scanner">
+        <div class="section-heading section-heading-tight">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> AI-POWERED SCREENING</div><h2>Leaf health scanner</h2><p class="section-subtitle">Upload a leaf photo to preview the disease screening experience.</p></div>
+          <span class="demo-tag">SIMULATED RESULTS</span>
+        </div>
+        <div class="scanner-layout">
+          <div class="panel upload-panel">
+            <div class="panel-title"><div><span class="panel-kicker">STEP 01</span><h3>Upload your leaf</h3></div><span class="tiny-badge">JPG · PNG · WEBP</span></div>
+            <label class="drop-zone" id="dropZone" for="leafInput">
+              <input type="file" id="leafInput" accept="image/png,image/jpeg,image/webp" hidden />
+              <div id="uploadPlaceholder">
+                <div class="upload-symbol"><span>↑</span></div>
+                <strong>Drop your image here</strong>
+                <p>or <span class="text-link">browse files</span> from your device</p>
+                <small>Use a well-lit photo with the leaf in focus.</small>
+              </div>
+              <div id="previewWrap" class="preview-wrap hidden">
+                <img id="leafPreview" alt="Selected crop leaf preview" />
+                <span class="image-change">Change image</span>
+              </div>
+            </label>
+            <div class="field-row">
+              <label for="cropType">Crop type</label>
+              <select id="cropType">
+                <option value="Tomato">Tomato</option><option value="Potato">Potato</option><option value="Rice">Rice</option><option value="Other">Other / unsure</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <label for="leafNotes">Anything unusual? <span class="optional">OPTIONAL</span></label>
+              <input id="leafNotes" type="text" placeholder="e.g. yellow edges, brown spots…" maxlength="160" />
+            </div>
+            <button id="analyzeBtn" class="button button-primary button-full" disabled>Run analysis <span>→</span></button>
+            
+          </div>
+          <div class="panel result-panel" id="resultPanel">
+            <div class="result-empty" id="resultEmpty">
+              <div class="empty-illustration"><div class="empty-ring"></div><span>♧</span><i>✦</i></div>
+              <h3>Your screening result will appear here</h3>
+              <p>Upload a leaf photo and click Detect Disease to see the prediction.</p>
+              <div class="result-checklist"><span>✓</span> Disease classification <span>✓</span> Next-step guidance <span>✓</span> Confidence indicator</div>
+            </div>
+            <div class="result-content hidden" id="resultContent">
+              <div class="result-header"><div><span class="panel-kicker">DEMO OUTPUT</span><h3>Screening preview</h3></div><span class="demo-tag">NOT A DIAGNOSIS</span></div>
+              <div class="result-status"><div class="status-icon">!</div><div><strong>Model not connected</strong><p>This is a placeholder result, not a prediction from your image.</p></div></div>
+              <div class="result-disease"><span class="result-label">DEMO LABEL</span><h2 id="demoLabel">Needs review</h2><p id="demoDescription">The trained CNN will return a disease class here after integration.</p></div>
+              <div class="confidence-row"><span>Model confidence</span><strong>—</strong></div><div class="confidence-track"><span></span></div>
+              <div class="result-actions"><a href="#advisory" class="button button-primary">View guidance <span>↓</span></a><button id="resetBtn" class="button button-quiet">Start over</button></div>
+              <p class="result-disclaimer">Do not apply pesticides or make crop-management decisions from this demo output.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="advisory">
+        <div class="section-heading section-heading-tight">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> RULE-BASED EXPERT SYSTEM</div><h2>Treatment & prevention advisory</h2><p class="section-subtitle">A structured place for verified, crop-specific recommendations.</p></div>
+          
+        </div>
+        <div class="advisory-grid">
+          <article class="panel advisory-main">
+            <div class="advisory-top"><span class="advisory-icon">✳</span><div><span class="panel-kicker" id="advisoryKicker">RECOMMENDATION PREVIEW</span><h3 id="advisoryTitle">Start with careful observation</h3></div></div>
+            <p class="advisory-intro" id="advisoryIntro">Until the expert rules are implemented, use these general observation steps rather than disease-specific treatment instructions.</p>
+            <div id="advisorySteps">
+            <div class="advice-step"><span class="step-check">01</span><div><strong>Inspect both sides of the leaf</strong><p>Look for spots, powdery growth, discoloration, curling, or visible pests.</p></div></div>
+            <div class="advice-step"><span class="step-check">02</span><div><strong>Check nearby plants</strong><p>Note whether symptoms occur on one plant or across a larger part of the field.</p></div></div>
+            <div class="advice-step"><span class="step-check">03</span><div><strong>Confirm before treating</strong><p>Consult a local agricultural extension officer or qualified agronomist if symptoms are unclear.</p></div></div>
+             </div>
+          </article>
+          <article class="panel safety-card">
+            <span class="panel-kicker">RESPONSIBLE AI</span><h3>Safety comes first</h3>
+            <p>Treatment advice must be validated for the crop, disease, location, and local regulations before it is published.</p>
+            <ul><li>Never infer pesticide dosage from an image alone.</li><li>Follow product labels and local guidance.</li><li>Escalate uncertain or severe cases to an expert.</li></ul>
+            <div class="safety-footer"><span class="status-dot"></span> Safety rules to be reviewed by the team</div>
+          </article>
+        </div>
+      </section>
+
+      
+
+      <footer class="footer"><a class="footer-brand" href="#overview">♧ LeafGuard AI</a><span>Student project prototype · </span><a href="#overview">Back to top ↑</a></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
