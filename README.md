@@ -15,3 +15,6 @@ Datasets: PlantVillage Dataset (Kaggle, emmarex)
           https://www.kaggle.com/datasets/tairoooo/rice-leaf-disease-dataset
           Used for: rice classes
 Uses: It provides farmers a real time idea of what particular disease is affecting their crops. It also provides advisory on steps needed to be taken to prevent the spread of the disease.
+
+Contributors are added.
+More Contributors are added
